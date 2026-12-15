@@ -16,9 +16,9 @@ variable "REVISION" { default = "" }
 variable "BASE_TAG" { default = "2026.12.14.1806" }
 variable "BASE_DIGEST" { default = "sha256:5deb392f72f6deca642bc30e9e3ed9614854b90c9c13189ccfe0b6d6c7a28f20" }
 
-variable "CLAUDE_VERSION" { default = "2.1.347" }
-variable "CODEX_VERSION" { default = "0.177.4" }
-variable "GEMINI_VERSION" { default = "0.73.0" }
+variable "CLAUDE_VERSION" { default = "2.1.348" }
+variable "CODEX_VERSION" { default = "0.178.0" }
+variable "GEMINI_VERSION" { default = "0.74.0" }
 variable "OPENCODE_VERSION" { default = "2.5.1" }
 
 variable "LOCAL" { default = true }
